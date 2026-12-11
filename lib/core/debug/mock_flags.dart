@@ -3,8 +3,12 @@
 class MockFlags {
   MockFlags._();
 
-  /// 500 ms by default; set to 5 s to verify the loading state.
-  static Duration loadDelay = const Duration(milliseconds: 500);
+  /// How long the mock server takes to answer a load. 5 s, so the skeleton
+  /// state is clearly visible.
+  static Duration loadDelay = const Duration(seconds: 5);
+
+  /// How long the mock server takes to answer a save.
+  static Duration saveDelay = const Duration(milliseconds: 700);
 
   /// Return an empty list.
   static bool forceEmpty = false;

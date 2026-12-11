@@ -6,6 +6,8 @@ enum NoticeCategory {
   const NoticeCategory(this.labelKey);
   final String labelKey;
 
-  static NoticeCategory parse(String value) => NoticeCategory.values
-      .firstWhere((c) => c.name == value.toLowerCase(), orElse: () => general);
+  static NoticeCategory parse(String value) => NoticeCategory.values.firstWhere(
+    (c) => c.name == value.toLowerCase(),
+    orElse: () => general,
+  );
 }

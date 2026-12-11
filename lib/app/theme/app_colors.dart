@@ -13,8 +13,8 @@ class AppColors {
   static const surface = Color(0xFFFFFFFF);
   static const border = Color(0xFFD6DEE3);
   static const mutedText = Color(0xFF5B6B73);
-  static const skeleton = Color(0xFFE3E9ED);
-  static const snackAction = Color(0xFFFFB4B7);
+  static const skeleton = Color(0xFFDFE4EE);
+  static const snackAction = Color(0xFFFFB24D);
 
   static const darkSurface = Color(0xFF0B1A22);
   static const darkCard = Color(0xFF13293A);

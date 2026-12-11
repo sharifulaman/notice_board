@@ -16,7 +16,7 @@ Status key: **Done** = in the working tree now. **Planned** = not yet built.
 chore: scaffold project with theme, router and localisation
 
 Set up the Flutter project with the folder structure from the brief
-(features/notices/{domain,data,presentation}) so screens and data
+(features/notices/{models,data,ui}) so screens and data
 can be developed separately. Add the palette, ThemeExtension for
 semantic colours, go_router with one route, and easy_localization
 with English and Bangla files. Read the palette from one file so
@@ -52,7 +52,7 @@ sees JSON shapes.
 ```
 
 **Files:**
-- `lib/features/notices/domain/notice.dart`, `notice_category.dart`, `notice_repository.dart`
+- `lib/features/notices/models/notice.dart`, `notice_category.dart`, `notice_repository.dart`
 - `lib/features/notices/data/notice_dto.dart`, `mock_notice_api.dart`, `mock_notice_repository.dart`
 - `lib/features/notices/data/assets/notices.json` (12 notices: 5 from brief, 7 added)
 - `lib/core/debug/mock_flags.dart`
@@ -87,9 +87,9 @@ Add the notices controller (AsyncNotifier) and the list screen.
 ```
 
 **Files:**
-- `lib/features/notices/presentation/notices_screen.dart`
-- `lib/features/notices/presentation/notices_controller.dart`
-- `lib/features/notices/presentation/widgets/notice_card.dart`, `notice_card_skeleton.dart`, `filter_chips.dart`, `empty_view.dart`, `error_view.dart`, `unread_empty_view.dart`
+- `lib/features/notices/ui/notices_screen.dart`
+- `lib/features/notices/ui/notices_controller.dart`
+- `lib/features/notices/ui/widgets/notice_card.dart`, `notice_card_skeleton.dart`, `filter_chips.dart`, `state_layout.dart`, `empty_view.dart`, `error_view.dart`, `unread_empty_view.dart`
 - `lib/core/storage/read_store.dart`
 - `lib/app/providers.dart` (wires repository to controller)
 - `README.md`, `test/`
@@ -124,9 +124,9 @@ The brief requires every prompt in the README. This table shows which prompts le
 | Commit | Prompts used |
 |---|---|
 | Planning (before commit 1) | 1. "Analyse this assessment brief and produce a full markdown analysis with gaps, architecture and a build plan." 2. "Explain this assessment in Bangla: what the app does, the stack, and what to submit." 3. "Which state management should I use for this app, and what extra features should I add without overloading the scope? Give a short markdown file." |
-| Commit 1 | 4. "Give me the project name options and a flutter create command." 5. "Design md file: palette, typography, spacing, components, states, dark mode and accessibility." 6. "Create the Flutter project structure with pubspec, lint rules and entry point." |
-| Commit 2 | Add the prompt used for the data layer here, one line per prompt. |
-| Commit 3 | Add the prompts used for the controller, rollback and persistence here, one line per prompt. |
+| Commit 1 | 0. "Analyse the full project against the requirements and show exactly 3 commits, with the md files committed." 4. "Give me the project name options and a flutter create command." 5. "Design md file: palette, typography, spacing, components, states, dark mode and accessibility." 6. "Create the Flutter project structure with pubspec, lint rules and entry point." |
+| Commit 2 | 9. "Fix the docs and build the project: add the domain model, mock API, DTO, repository and debug flags." |
+| Commit 3 | 10. "Build the notices controller with optimistic read, rollback, double-tap protection and persistence, then the screen, states, chips, tests and README." |
 | Docs | 7. "Make a README from the earlier decisions, add the AI prompts used, and keep it short and clear." 8. "Write the project overview, design file and commit plan, with the prompts per commit." |
 
 Rule: add each prompt here on the day it is used. Do not write the log at the end from memory.

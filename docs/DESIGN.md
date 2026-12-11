@@ -1,4 +1,4 @@
-# Notice 101: Design System
+# Notice Board: Design System
 
 Mood: calm, clear, scannable. Unread items are obvious at a glance. Read items fade back without becoming hard to read.
 
@@ -53,9 +53,9 @@ Mood: calm, clear, scannable. Unread items are obvious at a glance. Read items f
 | Error icon | `danger` | `darkDanger` |
 | Snackbar background | `ink` | `#1C3A4A` |
 | Snackbar text | white | `darkText` |
-| Snackbar action (Retry) | `#FFB4B7` | `darkDanger` |
+| Snackbar action (Retry) | `#FFB24D` (orange, as in the wireframe) | `darkDanger` |
 
-The wireframe uses an orange Retry. Orange is not in the suggested palette, so the design uses the danger tint instead.
+The snackbar Retry is orange, as in the wireframe.
 
 ## 2. Typography
 
@@ -70,7 +70,7 @@ The wireframe uses an orange Retry. Orange is not in the suggested palette, so t
 | Pill label ("New") | 11 | 700 | 14 |
 | Snackbar text | 14 | 500 | 20 |
 
-- Font: Inter for English, Noto Sans Bengali for Bangla.
+- Font: Inter for English, Noto Sans Bengali for Bangla, loaded at runtime with `google_fonts` (system font offline).
 - Bangla body uses line height 24 so vowel signs do not clip.
 - No text below 12.
 
@@ -99,17 +99,17 @@ Tap targets: at least 48 × 48 dp.
 
 ### 4.1 Notice card
 
-Anatomy: leading category icon in a tint square, title, meta line, trailing "New" pill when unread.
+Anatomy: leading coloured Material icon in a tint square (megaphone Exams, camera Classes, document General; not emoji, which web may not render), title, meta line, trailing bold "New" text when unread.
 
 | State | Look |
 |---|---|
-| Unread | Bold title, `primary` accent bar on the left, "New" pill |
-| Read | Medium title in `mutedText`, no pill, no accent bar |
-| Pending (save in flight) | Small progress indicator replaces the pill |
+| Unread | Bold title and a bold "New" label in `primaryText` |
+| Read | Medium title in `mutedText`, faded icon, no "New" label |
+| Pending (save in flight) | Three grey skeleton bars under the card until the save returns, then the body shows |
 | Expanded | Full body shown under meta, `AnimatedSize` 200 ms |
 | Pressed | `tint` background |
 
-Unread is shown by three cues at once, so it does not rely on colour: bold title, "New" text, and the accent bar.
+Unread does not rely on colour: bold title and the "New" text.
 
 Semantics label: `"Unread notice: <title>, <time>, <category>"` or `"Read notice: ..."`.
 

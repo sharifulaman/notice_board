@@ -2,97 +2,124 @@
   {
     "id": "n1",
     "title": "Exam routine published",
-    "category": "Exams",
+    "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
     "body": "The mid-term exam routine is now published. Exams start on Sunday at 10:00. Bring your admit card and two pens.",
-    "minutesAgo": 120,
-    "isRead": false
+    "body_bn": "মধ্যবর্তী পরীক্ষার রুটিন প্রকাশ করা হয়েছে। পরীক্ষা শুরু রবিবার সকাল ১০:০০টায়। প্রবেশপত্র ও দুটি কলম সঙ্গে আনবে।",
+    "category": "Exams",
+    "minutes_ago": 120,
+    "is_read": false,
+    "link": "https://10minuteschool.com/"
   },
   {
     "id": "n2",
     "title": "New live class added",
-    "category": "Classes",
+    "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
     "body": "A new live Physics class has been added for Thursday at 4:00 PM. Join from the Classes tab 5 minutes early.",
-    "minutesAgo": 1700,
-    "isRead": false
+    "body_bn": "বৃহস্পতিবার বিকেল ৪:০০টায় একটি নতুন লাইভ পদার্থবিজ্ঞান ক্লাস যুক্ত হয়েছে। ক্লাস ট্যাব থেকে ৫ মিনিট আগে যোগ দাও।",
+    "category": "Classes",
+    "minutes_ago": 1700,
+    "is_read": false
   },
   {
     "id": "n3",
     "title": "Holiday notice",
-    "category": "General",
+    "title_bn": "ছুটির নোটিশ",
     "body": "The school will remain closed on Monday for a public holiday. Classes resume on Tuesday.",
-    "minutesAgo": 3000,
-    "isRead": true
+    "body_bn": "সরকারি ছুটি উপলক্ষে সোমবার স্কুল বন্ধ থাকবে। ক্লাস আবার শুরু হবে মঙ্গলবার।",
+    "category": "General",
+    "minutes_ago": 3000,
+    "is_read": true
   },
   {
     "id": "n4",
     "title": "Fee reminder",
-    "category": "General",
+    "title_bn": "বেতনের তাগাদা",
     "body": "Monthly fee for this term is due by the 10th. Please pay at the accounts office or online.",
-    "minutesAgo": 4300,
-    "isRead": true
+    "body_bn": "এই টার্মের মাসিক বেতন ১০ তারিখের মধ্যে দিতে হবে। হিসাব অফিসে বা অনলাইনে পরিশোধ করো।",
+    "category": "General",
+    "minutes_ago": 4300,
+    "is_read": true
   },
   {
     "id": "n5",
     "title": "Math assignment due",
-    "category": "Classes",
+    "title_bn": "গণিত অ্যাসাইনমেন্টের সময়সীমা",
     "body": "Chapter 5 assignment is due this Friday. Submit it to your class teacher before the first period.",
-    "minutesAgo": 300,
-    "isRead": false
+    "body_bn": "৫ম অধ্যায়ের অ্যাসাইনমেন্ট এই শুক্রবারের মধ্যে জমা দিতে হবে। প্রথম পিরিয়ডের আগে শ্রেণিশিক্ষকের কাছে জমা দাও।",
+    "category": "Classes",
+    "minutes_ago": 300,
+    "is_read": false,
+    "link": "https://10minuteschool.com/"
   },
   {
     "id": "n6",
     "title": "Result publication date",
-    "category": "Exams",
+    "title_bn": "ফল প্রকাশের তারিখ",
     "body": "Half-yearly results will be published next Wednesday. Check the portal after 2:00 PM.",
-    "minutesAgo": 2900,
-    "isRead": false
+    "body_bn": "অর্ধবার্ষিক পরীক্ষার ফল আগামী বুধবার প্রকাশিত হবে। বিকেল ২:০০টার পর পোর্টালে দেখো।",
+    "category": "Exams",
+    "minutes_ago": 2900,
+    "is_read": false
   },
   {
     "id": "n7",
     "title": "Annual sports day",
-    "category": "General",
+    "title_bn": "বার্ষিক ক্রীড়া প্রতিযোগিতা",
     "body": "Annual sports day will be held on the 20th. Wear your house colour t-shirt.",
-    "minutesAgo": 5800,
-    "isRead": true
+    "body_bn": "বার্ষিক ক্রীড়া প্রতিযোগিতা ২০ তারিখে অনুষ্ঠিত হবে। নিজের হাউসের রঙের টি-শার্ট পরে আসবে।",
+    "category": "General",
+    "minutes_ago": 5800,
+    "is_read": true
   },
   {
     "id": "n8",
     "title": "Chemistry lab schedule",
-    "category": "Classes",
+    "title_bn": "রসায়ন ল্যাবের সময়সূচি",
     "body": "Lab sessions move to Room 204 starting next week. Wear a lab coat.",
-    "minutesAgo": 9000,
-    "isRead": false
+    "body_bn": "আগামী সপ্তাহ থেকে ল্যাব ক্লাস ২০৪ নম্বর কক্ষে হবে। ল্যাব কোট পরে আসবে।",
+    "category": "Classes",
+    "minutes_ago": 9000,
+    "is_read": false
   },
   {
     "id": "n9",
     "title": "Model test registration",
-    "category": "Exams",
+    "title_bn": "মডেল টেস্টের নিবন্ধন",
     "body": "Register for the model test by Thursday. Late registration is not accepted.",
-    "minutesAgo": 1500,
-    "isRead": false
+    "body_bn": "বৃহস্পতিবারের মধ্যে মডেল টেস্টের জন্য নিবন্ধন করো। দেরিতে নিবন্ধন গ্রহণ করা হবে না।",
+    "category": "Exams",
+    "minutes_ago": 1500,
+    "is_read": false
   },
   {
     "id": "n10",
     "title": "Library hours changed",
-    "category": "General",
+    "title_bn": "লাইব্রেরির সময় পরিবর্তন",
     "body": "The library will close at 5:00 PM on weekdays this month.",
-    "minutesAgo": 12000,
-    "isRead": true
+    "body_bn": "এই মাসে কার্যদিবসে লাইব্রেরি বিকেল ৫:০০টায় বন্ধ হবে।",
+    "category": "General",
+    "minutes_ago": 12000,
+    "is_read": true
   },
   {
     "id": "n11",
     "title": "Bangla grammar workshop",
-    "category": "Classes",
+    "title_bn": "বাংলা ব্যাকরণ কর্মশালা",
     "body": "A grammar workshop runs on Saturday, 11:00 AM in the auditorium.",
-    "minutesAgo": 20000,
-    "isRead": true
+    "body_bn": "শনিবার সকাল ১১:০০টায় অডিটোরিয়ামে একটি ব্যাকরণ কর্মশালা অনুষ্ঠিত হবে।",
+    "category": "Classes",
+    "minutes_ago": 20000,
+    "is_read": true,
+    "link": "https://10minuteschool.com/"
   },
   {
     "id": "n12",
     "title": "Practical exam seating plan",
-    "category": "Exams",
+    "title_bn": "ব্যবহারিক পরীক্ষার আসনবিন্যাস",
     "body": "The seating plan for practical exams is on the notice board outside the office.",
-    "minutesAgo": 40000,
-    "isRead": true
+    "body_bn": "ব্যবহারিক পরীক্ষার আসনবিন্যাস অফিসের বাইরের নোটিশ বোর্ডে টাঙানো আছে।",
+    "category": "Exams",
+    "minutes_ago": 40000,
+    "is_read": true
   }
 ]

@@ -1,4 +1,4 @@
-# Notice 101: Project Overview
+# Notice Board: Project Overview
 
 A single-screen school notice board in Flutter. Students see notices, unread ones stand out, tapping a notice expands it in place and marks it read straight away. A failed save rolls back with a Retry option.
 
@@ -7,7 +7,7 @@ A single-screen school notice board in Flutter. Students see notices, unread one
 | Area | Status |
 |---|---|
 | Project scaffold (pubspec, lint, entry point) | Done |
-| Folder structure (`features/notices/{domain,data,presentation}`) | Done |
+| Folder structure (`features/notices/{models,data,ui}`) | Done |
 | Theme, palette, spacing, router, localisation files | Done (commit 1) |
 | Data layer: mock API, DTO, repository | Done (commit 2) |
 | Notices screen with states, read flow, rollback, persistence, category chips | Done (commit 3) |
@@ -35,9 +35,9 @@ lib/
   app/                 router, theme, providers (composition root)
   core/                errors, debug flags, storage
   features/notices/
-    domain/            entity, repository interface
+    models/            entity, repository interface
     data/              mock API, DTO, repository implementation
-    presentation/      screen, controller, widgets
+    ui/                screen, controller, widgets
 ```
 
 - State: Riverpod (`AsyncNotifier` for the list, derived providers for badge and filter)

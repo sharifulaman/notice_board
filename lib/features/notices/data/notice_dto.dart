@@ -1,35 +1,40 @@
-import '../domain/notice.dart';
-import '../domain/notice_category.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
 
-class NoticeDto {
-  const NoticeDto({
-    required this.id,
-    required this.title,
-    required this.body,
-    required this.category,
-    required this.minutesAgo,
-    required this.isRead,
-  });
+import '../models/notice.dart';
+import '../models/notice_category.dart';
 
-  factory NoticeDto.fromJson(Map<String, dynamic> j) => NoticeDto(
-        id: j['id'] as String,
-        title: j['title'] as String,
-        body: j['body'] as String,
-        category: j['category'] as String,
-        minutesAgo: j['minutesAgo'] as int,
-        isRead: j['isRead'] as bool,
-      );
+part 'notice_dto.freezed.dart';
+part 'notice_dto.g.dart';
 
-  final String id, title, body, category;
-  final int minutesAgo;
-  final bool isRead;
+/// One notice as the API sends it (snake_case JSON).
+@freezed
+abstract class NoticeDto with _$NoticeDto {
+  const NoticeDto._();
 
-  Notice toEntity(DateTime now) => Notice(
-        id: id,
-        title: title,
-        body: body,
-        category: NoticeCategory.parse(category),
-        publishedAt: now.subtract(Duration(minutes: minutesAgo)),
-        isRead: isRead,
-      );
+  const factory NoticeDto({
+    required String id,
+    required String title,
+    required String titleBn,
+    required String body,
+    required String bodyBn,
+    required String category,
+    required DateTime publishedAt,
+    required bool isRead,
+    String? link,
+  }) = _NoticeDto;
+
+  factory NoticeDto.fromJson(Map<String, dynamic> json) =>
+      _$NoticeDtoFromJson(json);
+
+  Notice toEntity() => Notice(
+    id: id,
+    title: title,
+    titleBn: titleBn,
+    body: body,
+    bodyBn: bodyBn,
+    category: NoticeCategory.parse(category),
+    publishedAt: publishedAt,
+    isRead: isRead,
+    link: link,
+  );
 }

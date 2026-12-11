@@ -7,7 +7,7 @@ plugins {
 android {
     namespace = "com.trucklagbe.notice_board"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.1.12297006" // installed locally; flutter default 28.2 failed to auto-install
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

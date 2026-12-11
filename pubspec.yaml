@@ -30,15 +30,19 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  material_ui: ^1.1.0
-
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
   flutter_riverpod: ^3.5.0
   go_router: ^18.2.0
   shared_preferences: ^2.5.6
   easy_localization: ^3.0.8
+  google_fonts: ^9.0.0
+  dio: ^5.11.1
+  connectivity_plus: ^7.3.2
+  riverpod_annotation: ^4.0.8
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.12.0
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:
@@ -50,6 +54,11 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  riverpod_generator: ^4.0.10
+  build_runner: ^2.17.1
+  freezed: ^4.0.3
+  json_serializable: ^6.15.2
+  flutter_launcher_icons: ^0.14.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -95,3 +104,15 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    background_color: "#0891B2"
+    theme_color: "#0891B2"
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#0891B2"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+  remove_alpha_ios: true
