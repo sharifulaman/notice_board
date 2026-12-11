@@ -1,0 +1,98 @@
+[
+  {
+    "id": "n1",
+    "title": "Exam routine published",
+    "category": "Exams",
+    "body": "The mid-term exam routine is now published. Exams start on Sunday at 10:00. Bring your admit card and two pens.",
+    "minutesAgo": 120,
+    "isRead": false
+  },
+  {
+    "id": "n2",
+    "title": "New live class added",
+    "category": "Classes",
+    "body": "A new live Physics class has been added for Thursday at 4:00 PM. Join from the Classes tab 5 minutes early.",
+    "minutesAgo": 1700,
+    "isRead": false
+  },
+  {
+    "id": "n3",
+    "title": "Holiday notice",
+    "category": "General",
+    "body": "The school will remain closed on Monday for a public holiday. Classes resume on Tuesday.",
+    "minutesAgo": 3000,
+    "isRead": true
+  },
+  {
+    "id": "n4",
+    "title": "Fee reminder",
+    "category": "General",
+    "body": "Monthly fee for this term is due by the 10th. Please pay at the accounts office or online.",
+    "minutesAgo": 4300,
+    "isRead": true
+  },
+  {
+    "id": "n5",
+    "title": "Math assignment due",
+    "category": "Classes",
+    "body": "Chapter 5 assignment is due this Friday. Submit it to your class teacher before the first period.",
+    "minutesAgo": 300,
+    "isRead": false
+  },
+  {
+    "id": "n6",
+    "title": "Result publication date",
+    "category": "Exams",
+    "body": "Half-yearly results will be published next Wednesday. Check the portal after 2:00 PM.",
+    "minutesAgo": 2900,
+    "isRead": false
+  },
+  {
+    "id": "n7",
+    "title": "Annual sports day",
+    "category": "General",
+    "body": "Annual sports day will be held on the 20th. Wear your house colour t-shirt.",
+    "minutesAgo": 5800,
+    "isRead": true
+  },
+  {
+    "id": "n8",
+    "title": "Chemistry lab schedule",
+    "category": "Classes",
+    "body": "Lab sessions move to Room 204 starting next week. Wear a lab coat.",
+    "minutesAgo": 9000,
+    "isRead": false
+  },
+  {
+    "id": "n9",
+    "title": "Model test registration",
+    "category": "Exams",
+    "body": "Register for the model test by Thursday. Late registration is not accepted.",
+    "minutesAgo": 1500,
+    "isRead": false
+  },
+  {
+    "id": "n10",
+    "title": "Library hours changed",
+    "category": "General",
+    "body": "The library will close at 5:00 PM on weekdays this month.",
+    "minutesAgo": 12000,
+    "isRead": true
+  },
+  {
+    "id": "n11",
+    "title": "Bangla grammar workshop",
+    "category": "Classes",
+    "body": "A grammar workshop runs on Saturday, 11:00 AM in the auditorium.",
+    "minutesAgo": 20000,
+    "isRead": true
+  },
+  {
+    "id": "n12",
+    "title": "Practical exam seating plan",
+    "category": "Exams",
+    "body": "The seating plan for practical exams is on the notice board outside the office.",
+    "minutesAgo": 40000,
+    "isRead": true
+  }
+]
